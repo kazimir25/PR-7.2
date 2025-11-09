@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\repos\\PR 7\\PR 7.2\\PR 7.2 I\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F006889-00E4-3009-5C77-5575ABF14345}|UnitTest 7.2 I\\UnitTest 7.2 I.vcxproj|D:\\repos\\PR 7\\PR 7.2\\PR 7.2 I\\UnitTest 7.2 I\\UnitTest 7.2 I.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6F006889-00E4-3009-5C77-5575ABF14345}|UnitTest 7.2 I\\UnitTest 7.2 I.vcxproj|solutionrelative:UnitTest 7.2 I\\UnitTest 7.2 I.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42E36F81-ABC9-460E-B10B-76056D992D79}|PR 7.2 I\\PR 7.2 I.vcxproj|D:\\repos\\PR 7\\PR 7.2\\PR 7.2 I\\PR 7.2 I\\PR 7.2 I.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{42E36F81-ABC9-460E-B10B-76056D992D79}|PR 7.2 I\\PR 7.2 I.vcxproj|solutionrelative:PR 7.2 I\\PR 7.2 I.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest 7.2 I.cpp",
+              "DocumentMoniker": "D:\\repos\\PR 7\\PR 7.2\\PR 7.2 I\\UnitTest 7.2 I\\UnitTest 7.2 I.cpp",
+              "RelativeDocumentMoniker": "UnitTest 7.2 I\\UnitTest 7.2 I.cpp",
+              "ToolTip": "D:\\repos\\PR 7\\PR 7.2\\PR 7.2 I\\UnitTest 7.2 I\\UnitTest 7.2 I.cpp*",
+              "RelativeToolTip": "UnitTest 7.2 I\\UnitTest 7.2 I.cpp*",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvxgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-09T14:08:22.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PR 7.2 I.cpp",
+              "DocumentMoniker": "D:\\repos\\PR 7\\PR 7.2\\PR 7.2 I\\PR 7.2 I\\PR 7.2 I.cpp",
+              "RelativeDocumentMoniker": "PR 7.2 I\\PR 7.2 I.cpp",
+              "ToolTip": "D:\\repos\\PR 7\\PR 7.2\\PR 7.2 I\\PR 7.2 I\\PR 7.2 I.cpp",
+              "RelativeToolTip": "PR 7.2 I\\PR 7.2 I.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-09T12:45:43.476Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

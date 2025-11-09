@@ -1,0 +1,7 @@
+﻿  pch.cpp
+  UnitTest 7.2R.cpp
+D:\repos\PR 7\PR 7.2\PR 7.2 R\PR 7.2 R\PR 7.2 R.cpp(64,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest%207.2R.cpp')
+  
+     Creating library D:\repos\PR 7\PR 7.2\PR 7.2 R\x64\Debug\UnitTest 7.2R.lib and object D:\repos\PR 7\PR 7.2\PR 7.2 R\x64\Debug\UnitTest 7.2R.exp
+  UnitTest 7.2R.vcxproj -> D:\repos\PR 7\PR 7.2\PR 7.2 R\x64\Debug\UnitTest 7.2R.dll

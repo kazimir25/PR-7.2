@@ -1,0 +1,3 @@
+﻿  PR 7.2 R.cpp
+D:\repos\PR 7\PR 7.2\PR 7.2 R\PR 7.2 R\PR 7.2 R.cpp(64,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  PR 7.2 R.vcxproj -> D:\repos\PR 7\PR 7.2\PR 7.2 R\x64\Debug\PR 7.2 R.exe
